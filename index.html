@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>米序 · Mellow — Mac 任务管理</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head>
+<body><header><a href="./"><img width="42" src="icon.png" alt="">米序 · Mellow</a><nav><a href="support.html">使用支持</a><a href="privacy.html">隐私政策</a></nav></header>
+<main class="home"><span class="tag">适用于 macOS 14 及以上版本</span>
+<h1>今天，<em>先做哪一件？</em></h1>
+<p>米序按截止日期整理轻重缓急。你也可以手动调整，给重要的事留出时间。</p>
+<div class="tabs" role="group" aria-label="切换应用截图"><button aria-pressed="true">列表</button><button aria-pressed="false">月历</button><button aria-pressed="false">项目</button></div>
+<figure><img src="01.png" alt="米序任务列表" id="preview"></figure>
+<section><article><b>01</b><h2>随手记下，稍后整理</h2><p>按 ⌘N 新建任务。还没想好归在哪个项目？先放进「独立任务」。</p></article>
+<article><b>02</b><h2>把截止时间排进日历</h2><p>在月历中查看整月安排。开启苹果日历同步后，完成任务就会移除对应的日历事件。</p></article>
+<article><b>03</b><h2>让资料跟着项目走</h2><p>按项目查看任务，为每件事关联本机文件夹。下次继续时，直接从任务打开资料。</p></article></section></main>
+<script>
+const buttons=document.querySelectorAll('button'),preview=document.getElementById('preview');
+buttons.forEach((button,i)=>button.onclick=()=>{
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ preview.src=['01.png','02.png','03.png'][i];preview.alt='米序任务'+button.textContent;
+});
+</script>
+<footer>© 2026 米序 · Mellow<nav><a href="mailto:hello@mixumellow.com">联系我们</a><a href="support.html">使用支持</a><a href="privacy.html">隐私政策</a></nav></footer></body></html>
